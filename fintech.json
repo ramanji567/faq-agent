@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fn_001",
+    "question": "How do I open an account?",
+    "answer": "Download the app, tap 'Open Account', and complete identity verification (ID + selfie). Approval typically takes under 5 minutes.",
+    "tags": ["account", "open", "signup", "onboarding"]
+  },
+  {
+    "id": "fn_002",
+    "question": "Why do I need to verify my identity?",
+    "answer": "We require a government-issued ID and a live selfie to verify your identity, per financial regulations (KYC). Verification usually completes within minutes, but can take up to 24 hours.",
+    "tags": ["identity", "verification", "kyc", "security"]
+  },
+  {
+    "id": "fn_003",
+    "question": "My card was lost or stolen, what do I do?",
+    "answer": "Immediately freeze your card from Card > Freeze Card in the app to block new transactions. You can then order a free replacement, which arrives in 5-7 business days.",
+    "tags": ["card", "lost", "stolen", "freeze", "replacement"]
+  },
+  {
+    "id": "fn_004",
+    "question": "What are my transfer limits?",
+    "answer": "Standard accounts can transfer up to $2,500/day and $10,000/month. Verified Plus accounts have higher limits of $10,000/day.",
+    "tags": ["transfer", "limit", "money", "send"]
+  },
+  {
+    "id": "fn_005",
+    "question": "How do I dispute a transaction?",
+    "answer": "Go to Transactions > select the charge > Dispute Transaction. Disputes are reviewed within 10 business days, and provisional credit may be issued while under review.",
+    "tags": ["dispute", "transaction", "fraud", "chargeback"]
+  },
+  {
+    "id": "fn_006",
+    "question": "What interest rate do I earn on savings?",
+    "answer": "Savings accounts currently earn 4.25% APY, calculated daily and paid monthly. Rates are variable and can change with the market.",
+    "tags": ["interest", "rate", "savings", "apy"]
+  },
+  {
+    "id": "fn_007",
+    "question": "How do I get my account statements?",
+    "answer": "Monthly statements are available under Account > Statements as downloadable PDFs, going back up to 7 years.",
+    "tags": ["statement", "history", "download", "records"]
+  },
+  {
+    "id": "fn_008",
+    "question": "How do I close my account?",
+    "answer": "Go to Settings > Account > Close Account. Your balance must be $0 and all pending transactions cleared before closing.",
+    "tags": ["close", "account", "cancel"]
+  }
+]

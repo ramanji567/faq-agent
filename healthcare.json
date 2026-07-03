@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hc_001",
+    "question": "How do I book an appointment?",
+    "answer": "Go to Appointments > Book New, select your provider and an available time slot. You'll receive a confirmation email and a reminder 24 hours before.",
+    "tags": ["appointment", "book", "schedule", "provider"]
+  },
+  {
+    "id": "hc_002",
+    "question": "How do I cancel or reschedule an appointment?",
+    "answer": "You can cancel or reschedule up to 24 hours before your appointment at no charge from Appointments > Manage. Late cancellations may incur a $25 fee.",
+    "tags": ["appointment", "cancel", "reschedule"]
+  },
+  {
+    "id": "hc_003",
+    "question": "Is my insurance accepted and what will I owe?",
+    "answer": "Enter your insurance details under Settings > Insurance to see your estimated copay before booking. We're in-network with most major providers; out-of-network claims can be submitted for reimbursement.",
+    "tags": ["insurance", "copay", "coverage", "billing"]
+  },
+  {
+    "id": "hc_004",
+    "question": "How do I request a prescription refill?",
+    "answer": "Request a refill from Prescriptions > Request Refill. Your provider typically approves refills within 1-2 business days; urgent requests can be flagged for same-day review.",
+    "tags": ["prescription", "refill", "medication"]
+  },
+  {
+    "id": "hc_005",
+    "question": "How does a telehealth visit work?",
+    "answer": "Join your telehealth visit from Appointments > Join Video Visit, available 10 minutes before your scheduled time. You'll need a device with a camera and microphone.",
+    "tags": ["telehealth", "video", "visit", "virtual"]
+  },
+  {
+    "id": "hc_006",
+    "question": "How do I access my medical records?",
+    "answer": "Your visit summaries, lab results, and medical history are available under Records > My Health Record, typically within 24-48 hours of a visit.",
+    "tags": ["records", "medical", "history", "labs"]
+  },
+  {
+    "id": "hc_007",
+    "question": "How do I pay a bill or set up a payment plan?",
+    "answer": "View and pay bills under Billing > Statements. Payment plans are available for balances over $200 — contact billing support to set one up.",
+    "tags": ["billing", "payment", "bill", "plan"]
+  },
+  {
+    "id": "hc_008",
+    "question": "Is my health data private and secure?",
+    "answer": "All health data is encrypted and handled in compliance with HIPAA. Only you and your care team can access your records unless you grant explicit sharing permission.",
+    "tags": ["privacy", "hipaa", "security", "data"]
+  }
+]

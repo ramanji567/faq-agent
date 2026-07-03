@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ec_001",
+    "question": "How do I track my order?",
+    "answer": "Go to Orders > Track Order, or use the tracking link emailed to you at checkout. Most orders arrive within 3-7 business days.",
+    "tags": ["order", "tracking", "shipping", "delivery"]
+  },
+  {
+    "id": "ec_002",
+    "question": "What is your return and refund policy?",
+    "answer": "Items can be returned within 30 days of delivery for a full refund, provided they're unused and in original packaging. Refunds are processed within 5-7 business days after we receive the return.",
+    "tags": ["return", "refund", "policy", "exchange"]
+  },
+  {
+    "id": "ec_003",
+    "question": "How much does shipping cost and how long does it take?",
+    "answer": "Standard shipping (3-7 business days) is free on orders over $50, otherwise $5.99. Express shipping (1-2 business days) costs $14.99.",
+    "tags": ["shipping", "delivery", "cost", "express"]
+  },
+  {
+    "id": "ec_004",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, Amex, PayPal, and Apple Pay. Your card is charged at checkout, not when the order ships.",
+    "tags": ["payment", "checkout", "card", "paypal"]
+  },
+  {
+    "id": "ec_005",
+    "question": "How do I apply a promo code?",
+    "answer": "Enter your promo code at checkout in the 'Discount Code' field before clicking 'Place Order'. Codes can't be applied retroactively to completed orders.",
+    "tags": ["promo", "discount", "coupon", "code"]
+  },
+  {
+    "id": "ec_006",
+    "question": "Can I change my shipping address after placing an order?",
+    "answer": "You can edit your shipping address from Orders > Edit Order within 1 hour of placing it, as long as it hasn't shipped yet. After that, contact support.",
+    "tags": ["address", "shipping", "edit", "order"]
+  },
+  {
+    "id": "ec_007",
+    "question": "Can I get notified when an out-of-stock item is back?",
+    "answer": "Yes — click 'Notify Me' on any out-of-stock product page and we'll email you the moment it's back in stock.",
+    "tags": ["stock", "inventory", "notify", "availability"]
+  },
+  {
+    "id": "ec_008",
+    "question": "How do I cancel an order?",
+    "answer": "Orders can be cancelled for free within 1 hour of purchase from Orders > Cancel Order. After that, the order may already be processing and can't be cancelled.",
+    "tags": ["cancel", "order", "refund"]
+  }
+]

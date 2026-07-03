@@ -1,0 +1,22 @@
+{
+  "saas": {
+    "product_name": "Acme App",
+    "description": "a B2B SaaS project management and collaboration tool",
+    "faq_file": "saas.json"
+  },
+  "ecommerce": {
+    "product_name": "ShopWave",
+    "description": "an online e-commerce storefront platform",
+    "faq_file": "ecommerce.json"
+  },
+  "fintech": {
+    "product_name": "PayNest",
+    "description": "a digital banking / neobank mobile app",
+    "faq_file": "fintech.json"
+  },
+  "healthcare": {
+    "product_name": "MediCare Connect",
+    "description": "a patient portal for booking care and managing health records",
+    "faq_file": "healthcare.json"
+  }
+}
